@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-page: #faf9f6;
+  --bg-sidebar: #f4f2ed;
+  --bg-card: #ffffff;
+  --text-primary: #1c1917;
+  --text-muted: #57534e;
+  --border-subtle: #e7e5e4;
+  --brand-primary: #172554;
+  --brand-accent: #15803d;
+}
+
+.dark {
+  --bg-page: #0d1117;
+  --bg-sidebar: #11161f;
+  --bg-card: #161b22;
+  --text-primary: #f1f5f9;
+  --text-muted: #94a3b8;
+  --border-subtle: #21262d;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.font-editorial {
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+  letter-spacing: -0.02em;
+}
+
+html[dir="rtl"] body,
+html[dir="rtl"] .font-editorial {
+  font-family: "Noto Sans Arabic", "Jameel Noori Nastaleeq", Tahoma, sans-serif;
+  line-height: 1.9;
+  letter-spacing: 0;
+}
+
+/* Watermark pattern for protected quiz view */
+.quiz-watermark {
+  pointer-events: none;
+  user-select: none;
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  opacity: 0.04;
+  overflow: hidden;
+}
+
+/* Print optimization for Paper Mode */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}

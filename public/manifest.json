@@ -1,0 +1,18 @@
+{
+  "name": "ProofLearn — Proof of Learning Classroom",
+  "short_name": "ProofLearn",
+  "description": "AI-powered classroom and assessment platform that verifies genuine student understanding via personalized Viva checks and Understanding Scores.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#1e3a8a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
