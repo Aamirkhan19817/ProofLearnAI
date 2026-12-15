@@ -1,6 +1,6 @@
 # ProofLearn — Proof of Learning Classroom & Assessment Platform
 
-> **"AI can write the assignment. ProofLearn check if the student understood it."**
+> **"AI can write the assignment. ProofLearn checks if the student understood it."**
 
 Built for **AWS × IEEE HACKDAY (NUTECH Islamabad, 15th December 2026)** — Organized by AWS SBG NUTECH × IEEE Student Branch NUTECH.  
 **Tracks:** Track 1 (AI & Intelligent Applications) · Track 3 (Education & Accessibility)  
